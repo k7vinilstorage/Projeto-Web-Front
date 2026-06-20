@@ -538,6 +538,82 @@ ol {
     color: var(--branco); 
 }
 
+/* --- ESTILOS EXTRAS PARA A PÁGINA ADM --- */
+.form-container, .list-container, .search-container {
+    background: var(--chumbo);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--chumbo2);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-family: var(--fonte-ui);
+    margin-bottom: 0.5rem;
+    color: var(--cinza-texto);
+}
+
+.form-group input, .search-container input {
+    padding: 0.8rem;
+    background: var(--carvao);
+    border: 1px solid var(--chumbo2);
+    border-radius: 4px;
+    color: var(--branco);
+    font-family: var(--fonte-corpo);
+}
+
+.form-group input:focus, .search-container input:focus {
+    outline: none;
+    border-color: var(--lima);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.search-container {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+#listaUsuarios {
+    margin-top: 1rem;
+}
+
+#listaUsuarios li {
+    background: var(--carvao);
+    padding: 1rem;
+    border: 1px solid var(--chumbo2);
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-excluir {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--fonte-ui);
+    font-weight: bold;
+}
+
 @media (max-width: 900px) {
     .site-nav { 
         display: none; 

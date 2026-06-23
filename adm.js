@@ -13,13 +13,13 @@ const btnPesquisar = document.getElementById('btnPesquisar');
 
 // Função para buscar dados do Local Storage (retorna um array JS)
 function obterDados() {
-    const dados = localStorage.getItem(CHAVE_STORAGE);
-    return dados ? JSON.parse(dados) : [];
+    const dados = localStorage.getItem(CHAVE_STORAGE); // Recupera os dados armazenados como string JSON
+    return dados ? JSON.parse(dados) : []; // Retorna um array vazio se não houver dados, se houver, converte de volta para array JS
 }
 
 // Função para salvar o array de volta no Local Storage como JSON
 function salvarDados(dadosArray) {
-    localStorage.setItem(CHAVE_STORAGE, JSON.stringify(dadosArray));
+    localStorage.setItem(CHAVE_STORAGE, JSON.stringify(dadosArray)); // Armazena o array como string JSON
 }
 
 // Função para renderizar a lista na tela
@@ -30,15 +30,14 @@ function atualizarLista(termoPesquisa = '') {
     // Filtra os dados se houver termo de pesquisa (Critério 4)
     const dadosFiltrados = dados.filter(usuario => {
         const termo = termoPesquisa.toLowerCase();
-        return usuario.nome.toLowerCase().includes(termo) || 
-               usuario.email.toLowerCase().includes(termo);
+        return usuario.nome.toLowerCase().includes(termo) || usuario.email.toLowerCase().includes(termo);
     });
 
     dadosFiltrados.forEach((usuario, index) => {
-        const li = document.createElement('li');
+        const li = document.createElement('li'); //Cria um elemento <li> para cada usuário
         
         // Formata os dados para exibição (data, nome e email)
-        const info = document.createElement('div');
+        const info = document.createElement('div'); //Cria um <div> para conter as informações do usuário
         info.innerHTML = `<strong>Data:</strong> ${usuario.data} <br>
                           <strong>Nome:</strong> ${usuario.nome} <br>
                           <strong>E-mail:</strong> ${usuario.email}`;
@@ -49,9 +48,9 @@ function atualizarLista(termoPesquisa = '') {
         btnExcluir.className = 'btn-excluir';
         btnExcluir.onclick = () => excluirItem(usuario.id);
 
-        li.appendChild(info);
-        li.appendChild(btnExcluir);
-        listaUsuarios.appendChild(li);
+        li.appendChild(info); // Adiciona as informações do usuário ao <li>
+        li.appendChild(btnExcluir); // Adiciona o botão de excluir ao <li>
+        listaUsuarios.appendChild(li); // Adiciona o <li> na lista de usuários na tela
     });
 }
 
@@ -74,9 +73,9 @@ btnCadastrar.addEventListener('click', () => {
         data: dataAtual
     };
 
-    const dados = obterDados();
+    const dados = obterDados(); //Recupera os dados atuais do Local Storage
     dados.push(novoUsuario); // Adiciona no array
-    salvarDados(dados); // Salva na mesma chave (JSON)
+    salvarDados(dados); // Salva tudo com os novos dados no Local Storage
 
     // Limpa inputs e atualiza tela
     limparCampos();

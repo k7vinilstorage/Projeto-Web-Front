@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração — PrimeiroEmprego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <span class="logo-dot"></span> PRIMEIROEMPREGO
+        </a>
+        <nav class="site-nav">
+            <a href="index.html">Voltar ao Site</a>
+        </nav>
+    </header>
+
+    <main class="section" style="min-height: 70vh;">
+        <div class="section-header">
+            <h2>Administração de Usuários</h2>
+        </div>
+
+        <div class="form-container">
+            <form id="formUsuario">
+                <div class="form-group">
+                    <label for="nome">Nome do Usuário:</label>
+                    <input type="text" id="nome" required placeholder="Ex: Saltitão da Silva">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required placeholder="Ex: saltitao@email.com">
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="btnCadastrar" class="btn-ods">Cadastrar</button>
+                    <button type="button" id="btnLimpar" class="btn-ods" style="background: var(--chumbo2); color: var(--branco);">Limpar Campos</button>
+                </div>
+            </form>
+        </div>
+
+        <hr style="border-color: var(--chumbo2); margin: 3rem 0;">
+
+        <div class="search-container">
+            <input type="text" id="inputPesquisa" placeholder="Pesquisar por nome ou e-mail...">
+            <button type="button" id="btnPesquisar" class="btn-ods" style="padding: 0.5rem 1rem;">Pesquisar</button>
+        </div>
+
+        <div class="list-container" style="margin-top: 2rem;">
+            <h3>Usuários Cadastrados</h3>
+            <ul id="listaUsuarios">
+                </ul>
+            <br>
+            <button type="button" id="btnExcluirTodos" class="btn-ods" style="background: #ff4d4d; color: white;">Excluir Todos os Itens</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-link"><span class="logo-dot"></span> PRIMEIROEMPREGO</a>
+                <p>Painel Administrativo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="adm.js"></script>
+</body>
+</html>

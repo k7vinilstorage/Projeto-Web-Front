@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;600;700&display=swap');
+
+:root {
+    --lima: #c8f125;
+    --neon-lima: #d9ff5c;
+    --sombra-lima: #9cb81c;
+    --carvao: #141414;
+    --chumbo: #2a2a2a;
+    --chumbo2: #3a3a3a;
+    --branco: #ffffff;
+    --cinza-texto: #a0a0a0;
+    --vermelho: #ff4d4d;
+    --sombra-vermelho: #c0392b;
+    --fonte-display: 'Bebas Neue', sans-serif;
+    --fonte-corpo: 'Lora', serif;
+    --fonte-ui: 'Outfit', sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--carvao);
+    color: var(--branco);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 200;
+    background: var(--carvao);
+    border-bottom: 1px solid var(--chumbo2);
+    padding: 0 2rem;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo-link {
+    font-family: var(--fonte-display);
+    font-size: 1.6rem;
+    color: var(--branco);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 1px;
+}
+
+.logo-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--lima);
+    flex-shrink: 0;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-left: auto;
+}
+
+.site-nav a {
+    font-family: var(--fonte-ui);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--cinza-texto);
+    transition: color 0.2s;
+}
+
+.site-nav a:hover {
+    color: var(--branco);
+}
+
+.nav-toggle-input {
+    display: none;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem;
+}
+
+.section-header {
+    margin-bottom: 2.5rem;
+}
+
+.section-header h2 {
+    font-family: var(--fonte-display);
+    font-size: 2.8rem;
+    color: var(--branco);
+    letter-spacing: 1px;
+}
+
+.btn-ods {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--fonte-ui);
+    font-weight: 700;
+    font-size: 0.95rem;
+    background: var(--lima);
+    color: var(--carvao);
+    border: 2px solid var(--lima);
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--sombra-lima);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-ods:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--sombra-lima);
+}
+
+.btn-ods:active {
+    transform: translateY(4px);
+    box-shadow: 0 0px 0 var(--sombra-lima);
+}
+
+.btn-ods.btn-secundario {
+    background: var(--chumbo2);
+    color: var(--branco);
+    border-color: var(--chumbo2);
+    box-shadow: 0 4px 0 var(--carvao);
+}
+
+.btn-ods.btn-secundario:hover {
+    box-shadow: 0 6px 0 var(--carvao);
+}
+
+.btn-ods.btn-secundario:active {
+    box-shadow: 0 0px 0 var(--carvao);
+}
+
+.btn-ods.btn-perigo {
+    background: var(--vermelho);
+    color: var(--branco);
+    border-color: var(--vermelho);
+    box-shadow: 0 4px 0 var(--sombra-vermelho);
+}
+
+.btn-ods.btn-perigo:hover {
+    box-shadow: 0 6px 0 var(--sombra-vermelho);
+}
+
+.btn-ods.btn-perigo:active {
+    box-shadow: 0 0px 0 var(--sombra-vermelho);
+}
+
+.form-container, .list-container, .search-container {
+    background: var(--chumbo);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--chumbo2);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-family: var(--fonte-ui);
+    margin-bottom: 0.5rem;
+    color: var(--cinza-texto);
+}
+
+.form-group input, .search-container input {
+    padding: 0.8rem;
+    background: var(--carvao);
+    border: 1px solid var(--chumbo2);
+    border-radius: 4px;
+    color: var(--branco);
+    font-family: var(--fonte-ui);
+}
+
+.form-group input:focus, .search-container input:focus {
+    outline: none;
+    border-color: var(--lima);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.search-container {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+#listaUsuarios {
+    margin-top: 1rem;
+}
+
+#listaUsuarios li {
+    background: var(--carvao);
+    padding: 1rem;
+    border: 1px solid var(--chumbo2);
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-excluir {
+    background: var(--vermelho);
+    color: var(--branco);
+    border: 2px solid var(--vermelho);
+    padding: 0.4rem 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--fonte-ui);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    box-shadow: 0 3px 0 var(--sombra-vermelho);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-excluir:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 var(--sombra-vermelho);
+}
+
+.btn-excluir:active {
+    transform: translateY(3px);
+    box-shadow: 0 0px 0 var(--sombra-vermelho);
+}
+
+.site-footer {
+    background: var(--carvao);
+    border-top: 1px solid var(--chumbo2);
+    padding: 4rem 1.5rem 2rem;
+    margin-top: 2rem;
+}
+
+.footer-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+}
+
+.footer-brand p {
+    font-size: 0.9rem;
+    color: var(--cinza-texto);
+    margin-top: 0.8rem;
+    max-width: 300px;
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        padding: 0 1.5rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn-ods {
+        width: 100%;
+    }
+}

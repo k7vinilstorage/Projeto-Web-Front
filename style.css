@@ -467,31 +467,37 @@ ol {
     font-style: italic; 
 }
 
-.btn-ods { 
-    font-family: var(--fonte-ui); 
-    font-weight: 700; 
-    font-size: 0.95rem; 
-    background: var(--lima); 
-    color: var(--carvao); 
-    padding: 1rem 2rem; 
-    border-radius: 4px; 
-    white-space: nowrap; 
+.btn-ods {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--fonte-ui);
+    font-weight: 700;
+    font-size: 0.95rem;
+    background: var(--lima);
+    color: var(--carvao);
+    border: 2px solid var(--lima);
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    white-space: nowrap;
     letter-spacing: 1px;
+    cursor: pointer;
     box-shadow: 0 4px 0 var(--sombra-lima);
     transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
-.btn-ods:hover { 
-    transform: translateY(-2px); 
-    box-shadow: 0 6px 0 var(--sombra-lima); 
+.btn-ods:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--sombra-lima);
 }
 
-.btn-ods:active { 
-    transform: translateY(4px); 
-    box-shadow: 0 0px 0 var(--sombra-lima); 
+.btn-ods:active {
+    transform: translateY(4px);
+    box-shadow: 0 0px 0 var(--sombra-lima);
 }
 
-.site-footer { 
+.site-footer {
     background: var(--carvao); 
     border-top: 1px solid var(--chumbo2); 
     padding: 4rem 1.5rem 2rem; 
@@ -534,84 +540,8 @@ ol {
     transition: color 0.2s; 
 }
 
-.footer-col a:hover { 
-    color: var(--branco); 
-}
-
-/* --- ESTILOS EXTRAS PARA A PÁGINA ADM --- */
-.form-container, .list-container, .search-container {
-    background: var(--chumbo);
-    padding: 2rem;
-    border-radius: 8px;
-    border: 1px solid var(--chumbo2);
-    margin-bottom: 2rem;
-}
-
-.form-group {
-    margin-bottom: 1.5rem;
-    display: flex;
-    flex-direction: column;
-}
-
-.form-group label {
-    font-family: var(--fonte-ui);
-    margin-bottom: 0.5rem;
-    color: var(--cinza-texto);
-}
-
-.form-group input, .search-container input {
-    padding: 0.8rem;
-    background: var(--carvao);
-    border: 1px solid var(--chumbo2);
-    border-radius: 4px;
+.footer-col a:hover {
     color: var(--branco);
-    font-family: var(--fonte-corpo);
-}
-
-.form-group input:focus, .search-container input:focus {
-    outline: none;
-    border-color: var(--lima);
-}
-
-.form-actions {
-    display: flex;
-    gap: 1rem;
-}
-
-.search-container {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-}
-
-.search-container input {
-    flex: 1;
-}
-
-#listaUsuarios {
-    margin-top: 1rem;
-}
-
-#listaUsuarios li {
-    background: var(--carvao);
-    padding: 1rem;
-    border: 1px solid var(--chumbo2);
-    border-radius: 4px;
-    margin-bottom: 0.5rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.btn-excluir {
-    background: #ff4d4d;
-    color: white;
-    border: none;
-    padding: 0.4rem 0.8rem;
-    border-radius: 4px;
-    cursor: pointer;
-    font-family: var(--fonte-ui);
-    font-weight: bold;
 }
 
 @media (max-width: 900px) {
